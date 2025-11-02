@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meter/Imperial Unit Conversion!</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="container">
+        <div class="input-field">
+            <h1 class="title-el">Meter/Imperial Unit Conversion!</h1>
+            <input id="input-unit" type="number">
+            <button onclick="ConvertTo()" id="convert-btn">Convert</button>
+        </div>
+        <div class="result-field">
+            <div class="show-result">
+                <h2>Length(Meter/Feet)</h2>
+                <p id="meter-feet"></p>
+            </div>
+            <div class="show-result">
+                <h2>Volume(Liters/Gallons)</h2>
+                <p id="liter-gallon"></p>
+            </div>
+            <div class="show-result">
+                <h2>Mass(Kilograms/Pounds)</h2>
+                <p id="kilogram-pound"></p>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
